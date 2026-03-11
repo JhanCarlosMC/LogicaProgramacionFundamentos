@@ -332,7 +332,9 @@
 
         <nav>
             <ul>
+                <li><a href="#tipos-datos">Tipos de Datos</a></li>
                 <li><a href="#variables">Variables y Constantes</a></li>
+                <li><a href="#operadores">Operadores</a></li>
                 <li><a href="#expresiones">Expresiones</a></li>
                 <li><a href="#if">If Simple</a></li>
                 <li><a href="#if-else">If-Else</a></li>
@@ -343,6 +345,149 @@
         </nav>
 
         <div class="content">
+            <!-- Tipos de Datos -->
+            <section id="tipos-datos" class="section">
+                <h2>🔢 Tipos de Datos en Java</h2>
+                <p>En Java existen dos categorías principales de tipos de datos: <strong>primitivos</strong> y <strong>referenciados</strong>. Los tipos de datos determinan qué valores puede almacenar una variable y qué operaciones se pueden realizar con ella.</p>
+
+                <h3>📌 Tipos Primitivos</h3>
+                <p>Los tipos primitivos son los tipos de datos más básicos en Java. No son objetos y almacenan el valor directamente.</p>
+
+                <h4>Tipos Enteros</h4>
+                <table>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Tamaño</th>
+                        <th>Rango</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                    <tr>
+                        <td><code>byte</code></td>
+                        <td>8 bits</td>
+                        <td>-128 a 127</td>
+                        <td><code>byte edad = 25;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>short</code></td>
+                        <td>16 bits</td>
+                        <td>-32,768 a 32,767</td>
+                        <td><code>short año = 2024;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>int</code></td>
+                        <td>32 bits</td>
+                        <td>-2^31 a 2^31-1</td>
+                        <td><code>int poblacion = 1000000;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>long</code></td>
+                        <td>64 bits</td>
+                        <td>-2^63 a 2^63-1</td>
+                        <td><code>long distancia = 10000000000L;</code></td>
+                    </tr>
+                </table>
+
+                <h4>Tipos Decimales (Punto Flotante)</h4>
+                <table>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Tamaño</th>
+                        <th>Precisión</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                    <tr>
+                        <td><code>float</code></td>
+                        <td>32 bits</td>
+                        <td>6-7 dígitos decimales</td>
+                        <td><code>float precio = 19.99f;</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>double</code></td>
+                        <td>64 bits</td>
+                        <td>15-16 dígitos decimales</td>
+                        <td><code>double pi = 3.14159265359;</code></td>
+                    </tr>
+                </table>
+
+                <h4>Tipos Carácter y Booleano</h4>
+                <table>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Descripción</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                    <tr>
+                        <td><code>char</code></td>
+                        <td>Un solo carácter (16 bits Unicode)</td>
+                        <td><code>char letra = 'A';</code></td>
+                    </tr>
+                    <tr>
+                        <td><code>boolean</code></td>
+                        <td>Valor verdadero o falso</td>
+                        <td><code>boolean activo = true;</code></td>
+                    </tr>
+                </table>
+
+                <div class="code-block"><span class="comment">// Ejemplos de tipos primitivos</span>
+<span class="type">byte</span> edad = <span class="number">25</span>;
+<span class="type">short</span> año = <span class="number">2024</span>;
+<span class="type">int</span> poblacion = <span class="number">1000000</span>;
+<span class="type">long</span> distancia = <span class="number">10000000000L</span>; <span class="comment">// Nota: se usa 'L' al final</span>
+
+<span class="type">float</span> precio = <span class="number">19.99f</span>;       <span class="comment">// Nota: se usa 'f' al final</span>
+<span class="type">double</span> pi = <span class="number">3.14159265359</span>;
+
+<span class="type">char</span> letra = <span class="string">'A'</span>;
+<span class="type">char</span> simbolo = <span class="string">'@'</span>;
+
+<span class="type">boolean</span> activo = <span class="keyword">true</span>;
+<span class="type">boolean</span> vacio = <span class="keyword">false</span>;</div>
+
+                <h3>📌 Tipo String (Cadena de Texto)</h3>
+                <p>El tipo <code>String</code> NO es primitivo, es una clase que representa una secuencia de caracteres. Se usa mucho en Java y tiene características especiales.</p>
+
+                <div class="code-block"><span class="comment">// Declaración de Strings</span>
+<span class="type">String</span> nombre = <span class="string">"Juan"</span>;
+<span class="type">String</span> apellido = <span class="string">"Pérez"</span>;
+<span class="type">String</span> saludo = <span class="string">"Hola, ¿cómo estás?"</span>;
+<span class="type">String</span> vacio = <span class="string">""</span>; <span class="comment">// String vacío</span>
+
+<span class="comment">// Concatenación de Strings</span>
+<span class="type">String</span> nombreCompleto = nombre + <span class="string">" "</span> + apellido;
+<span class="comment">// Resultado: "Juan Pérez"</span>
+
+<span class="comment">// Concatenación con números</span>
+<span class="type">String</span> mensaje = <span class="string">"Tienes "</span> + <span class="number">18</span> + <span class="string">" años"</span>;
+<span class="comment">// Resultado: "Tienes 18 años"</span></div>
+
+                <div class="note-box">
+                    <h4>💡 Importante - Diferencia entre Primitivos y String</h4>
+                    <ul>
+                        <li><strong>Primitivos:</strong> Empiezan con minúscula (<code>int</code>, <code>double</code>, <code>boolean</code>, etc.)</li>
+                        <li><strong>String:</strong> Empieza con mayúscula porque es una clase</li>
+                        <li><strong>Primitivos:</strong> Almacenan el valor directamente</li>
+                        <li><strong>String:</strong> Almacena una referencia al objeto</li>
+                    </ul>
+                </div>
+
+                <div class="interactive-demo">
+                    <h4>🎮 Explorador de Tipos de Datos</h4>
+                    <div class="input-group">
+                        <label for="tipoDato">Selecciona un tipo de dato:</label>
+                        <select id="tipoDato" onchange="mostrarInfoTipo()">
+                            <option value="int">int (entero)</option>
+                            <option value="double">double (decimal)</option>
+                            <option value="boolean">boolean (verdadero/falso)</option>
+                            <option value="char">char (carácter)</option>
+                            <option value="String">String (texto)</option>
+                        </select>
+                    </div>
+                    <div class="result-box" id="tipoResult">
+                        Selecciona un tipo de dato para ver su información...
+                    </div>
+                </div>
+            </section>
+
             <!-- Variables y Constantes -->
             <section id="variables" class="section">
                 <h2>📦 Variables y Constantes</h2>
@@ -399,12 +544,14 @@
                 </div>
             </section>
 
-            <!-- Expresiones -->
-            <section id="expresiones" class="section">
-                <h2>➕ Expresiones</h2>
-                <p>Una expresión es una combinación de variables, operadores y valores que produce un resultado.</p>
+            <!-- Operadores -->
+            <section id="operadores" class="section">
+                <h2>⚙️ Operadores en Java</h2>
+                <p>Los operadores son símbolos que le indican al compilador que realice operaciones específicas sobre uno o más operandos (variables o valores).</p>
 
-                <h3>Operadores Aritméticos</h3>
+                <h3>🔢 Operadores Aritméticos</h3>
+                <p>Se utilizan para realizar operaciones matemáticas básicas.</p>
+
                 <table>
                     <tr>
                         <th>Operador</th>
@@ -438,20 +585,292 @@
                     </tr>
                     <tr>
                         <td>%</td>
-                        <td>Módulo (resto)</td>
+                        <td>Módulo (resto de la división)</td>
                         <td>10 % 3</td>
                         <td>1</td>
                     </tr>
                 </table>
 
-                <h3>Jerarquía de Operadores</h3>
-                <p>Los operadores se evalúan en este orden:</p>
+                <div class="code-block"><span class="type">int</span> a = <span class="number">10</span>;
+<span class="type">int</span> b = <span class="number">3</span>;
+
+<span class="type">int</span> suma = a + b;        <span class="comment">// 13</span>
+<span class="type">int</span> resta = a - b;       <span class="comment">// 7</span>
+<span class="type">int</span> multi = a * b;       <span class="comment">// 30</span>
+<span class="type">int</span> division = a / b;    <span class="comment">// 3 (división entera)</span>
+<span class="type">int</span> resto = a % b;        <span class="comment">// 1 (resto de 10/3)</span></div>
+
+                <div class="note-box">
+                    <h4>💡 Nota sobre la División</h4>
+                    <p>En Java, si divides dos enteros, el resultado es un entero (se pierde la parte decimal). Para obtener decimales, al menos uno de los números debe ser <code>double</code> o <code>float</code>.</p>
+                    <div class="code-block" style="margin-top: 10px;"><span class="type">int</span> resultado1 = <span class="number">10</span> / <span class="number">3</span>;    <span class="comment">// 3 (se pierde 0.333...)</span>
+<span class="type">double</span> resultado2 = <span class="number">10.0</span> / <span class="number">3</span>; <span class="comment">// 3.333...</span>
+<span class="type">double</span> resultado3 = <span class="number">10</span> / <span class="number">3.0</span>; <span class="comment">// 3.333...</span>
+<span class="type">double</span> resultado4 = (<span class="type">double</span>)<span class="number">10</span> / <span class="number">3</span>; <span class="comment">// 3.333... (casting)</span></div>
+                </div>
+
+                <h3>⚖️ Operadores Relacionales (de Comparación)</h3>
+                <p>Se utilizan para comparar dos valores. Siempre devuelven un valor <code>boolean</code> (<code>true</code> o <code>false</code>).</p>
+
+                <table>
+                    <tr>
+                        <th>Operador</th>
+                        <th>Descripción</th>
+                        <th>Ejemplo</th>
+                        <th>Resultado (si a=5, b=3)</th>
+                    </tr>
+                    <tr>
+                        <td>==</td>
+                        <td>Igual a</td>
+                        <td>a == b</td>
+                        <td>false</td>
+                    </tr>
+                    <tr>
+                        <td>!=</td>
+                        <td>Diferente de</td>
+                        <td>a != b</td>
+                        <td>true</td>
+                    </tr>
+                    <tr>
+                        <td>&gt;</td>
+                        <td>Mayor que</td>
+                        <td>a &gt; b</td>
+                        <td>true</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;</td>
+                        <td>Menor que</td>
+                        <td>a &lt; b</td>
+                        <td>false</td>
+                    </tr>
+                    <tr>
+                        <td>&gt;=</td>
+                        <td>Mayor o igual que</td>
+                        <td>a &gt;= b</td>
+                        <td>true</td>
+                    </tr>
+                    <tr>
+                        <td>&lt;=</td>
+                        <td>Menor o igual que</td>
+                        <td>a &lt;= b</td>
+                        <td>false</td>
+                    </tr>
+                </table>
+
+                <div class="code-block"><span class="type">int</span> edad = <span class="number">18</span>;
+<span class="type">int</span> edadMinima = <span class="number">18</span>;
+
+<span class="comment">// Verificar si puede votar</span>
+<span class="type">boolean</span> puedeVotar = edad >= edadMinima; <span class="comment">// true</span>
+
+<span class="comment">// Otros ejemplos</span>
+<span class="type">boolean</span> esMenor = edad < <span class="number">18</span>;          <span class="comment">// false</span>
+<span class="type">boolean</span> esDiferente = edad != <span class="number">20</span>;        <span class="comment">// true</span>
+<span class="type">boolean</span> esIgual = edad == <span class="number">18</span>;            <span class="comment">// true</span></div>
+
+                <div class="note-box">
+                    <h4>⚠️ ¡Cuidado con el operador == !</h4>
+                    <p>Un error común es usar <code>=</code> (asignación) en lugar de <code>==</code> (comparación).</p>
+                    <div class="code-block" style="margin-top: 10px;"><span class="comment">// ❌ INCORRECTO: esto asigna valor, no compara</span>
+<span class="keyword">if</span> (edad = <span class="number">18</span>) { ... } <span class="comment">// ¡Error de compilación!</span>
+
+<span class="comment">// ✅ CORRECTO: esto compara valores</span>
+<span class="keyword">if</span> (edad == <span class="number">18</span>) { ... }</div>
+                </div>
+
+                <h3>🔗 Operadores Lógicos</h3>
+                <p>Se utilizan para combinar múltiples condiciones. Devuelven <code>true</code> o <code>false</code>.</p>
+
+                <table>
+                    <tr>
+                        <th>Operador</th>
+                        <th>Descripción</th>
+                        <th>Ejemplo</th>
+                        <th>Resultado</th>
+                    </tr>
+                    <tr>
+                        <td>&amp;&amp;</td>
+                        <td>AND (Y): verdadero si AMBAS son verdaderas</td>
+                        <td>true &amp;&amp; true</td>
+                        <td>true</td>
+                    </tr>
+                    <tr>
+                        <td>&amp;&amp;</td>
+                        <td>AND (Y): falso si ALGUNA es falsa</td>
+                        <td>true &amp;&amp; false</td>
+                        <td>false</td>
+                    </tr>
+                    <tr>
+                        <td>||</td>
+                        <td>OR (O): verdadero si ALGUNA es verdadera</td>
+                        <td>true || false</td>
+                        <td>true</td>
+                    </tr>
+                    <tr>
+                        <td>||</td>
+                        <td>OR (O): falso si AMBAS son falsas</td>
+                        <td>false || false</td>
+                        <td>false</td>
+                    </tr>
+                    <tr>
+                        <td>!</td>
+                        <td>NOT (NO): invierte el valor</td>
+                        <td>!true</td>
+                        <td>false</td>
+                    </tr>
+                </table>
+
+                <div class="code-block"><span class="type">int</span> edad = <span class="number">25</span>;
+<span class="type">boolean</span> tieneLicencia = <span class="keyword">true</span>;
+
+<span class="comment">// AND: debe cumplir ambas condiciones</span>
+<span class="type">boolean</span> puedeConducir = edad >= <span class="number">18</span> && tieneLicencia; <span class="comment">// true</span>
+
+<span class="comment">// OR: debe cumplir al menos una condición</span>
+<span class="type">boolean</span> esJovenOAdulto = edad < <span class="number">18</span> || edad >= <span class="number">18</span>; <span class="comment">// true</span>
+
+<span class="comment">// NOT: invierte el valor</span>
+<span class="type">boolean</span> noTieneLicencia = !tieneLicencia; <span class="comment">// false</span>
+
+<span class="comment">// Ejemplo más complejo</span>
+<span class="type">int</span> nota = <span class="number">85</span>;
+<span class="type">int</span> asistencia = <span class="number">90</span>;
+<span class="type">boolean</span> aprueba = nota >= <span class="number">60</span> && asistencia >= <span class="number">80</span>; <span class="comment">// true</span></div>
+
+                <div class="tree-container">
+                    <h4>🌳 Tabla de Verdad - Operador AND (&&)</h4>
+                    <table style="max-width: 400px; margin: 0 auto;">
+                        <tr>
+                            <th>Condición A</th>
+                            <th>Condición B</th>
+                            <th>A &amp;&amp; B</th>
+                        </tr>
+                        <tr>
+                            <td>true</td>
+                            <td>true</td>
+                            <td><span style="color: #28a745; font-weight: bold;">true</span></td>
+                        </tr>
+                        <tr>
+                            <td>true</td>
+                            <td>false</td>
+                            <td><span style="color: #dc3545; font-weight: bold;">false</span></td>
+                        </tr>
+                        <tr>
+                            <td>false</td>
+                            <td>true</td>
+                            <td><span style="color: #dc3545; font-weight: bold;">false</span></td>
+                        </tr>
+                        <tr>
+                            <td>false</td>
+                            <td>false</td>
+                            <td><span style="color: #dc3545; font-weight: bold;">false</span></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="tree-container">
+                    <h4>🌳 Tabla de Verdad - Operador OR (||)</h4>
+                    <table style="max-width: 400px; margin: 0 auto;">
+                        <tr>
+                            <th>Condición A</th>
+                            <th>Condición B</th>
+                            <th>A || B</th>
+                        </tr>
+                        <tr>
+                            <td>true</td>
+                            <td>true</td>
+                            <td><span style="color: #28a745; font-weight: bold;">true</span></td>
+                        </tr>
+                        <tr>
+                            <td>true</td>
+                            <td>false</td>
+                            <td><span style="color: #28a745; font-weight: bold;">true</span></td>
+                        </tr>
+                        <tr>
+                            <td>false</td>
+                            <td>true</td>
+                            <td><span style="color: #28a745; font-weight: bold;">true</span></td>
+                        </tr>
+                        <tr>
+                            <td>false</td>
+                            <td>false</td>
+                            <td><span style="color: #dc3545; font-weight: bold;">false</span></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <h3>📊 Jerarquía de Operadores</h3>
+                <p>Los operadores se evalúan en este orden (de mayor a menor prioridad):</p>
                 <ol>
-                    <li>Paréntesis ()</li>
-                    <li>Multiplicación, división, módulo (*, /, %)</li>
-                    <li>Suma y resta (+, -)</li>
+                    <li><strong>Paréntesis</strong> ()</li>
+                    <li><strong>Operadores unarios</strong> (!, -)</li>
+                    <li><strong>Multiplicación, división, módulo</strong> (*, /, %)</li>
+                    <li><strong>Suma y resta</strong> (+, -)</li>
+                    <li><strong>Relacionales</strong> (&lt;, &gt;, &lt;=, &gt;=)</li>
+                    <li><strong>Igualdad</strong> (==, !=)</li>
+                    <li><strong>AND lógico</strong> (&amp;&amp;)</li>
+                    <li><strong>OR lógico</strong> (||)</li>
+                    <li><strong>Asignación</strong> (=)</li>
                 </ol>
 
+                <div class="code-block"><span class="comment">// Ejemplo de jerarquía de operadores</span>
+<span class="type">int</span> a = <span class="number">10</span>;
+<span class="type">int</span> b = <span class="number">5</span>;
+<span class="type">int</span> c = <span class="number">2</span>;
+
+<span class="comment">// Se evalúa: (10 > 5) && (5 < 2) = true && false = false</span>
+<span class="type">boolean</span> resultado = a > b && b < c; <span class="comment">// false</span>
+
+<span class="comment">// Con paréntesis cambia el orden</span>
+<span class="comment">// Se evalúa: 10 > (5 && 5) < 2 → ERROR en compilación</span>
+<span class="comment">// Los paréntesis agrupan correctamente:</span>
+<span class="type">boolean</span> resultado2 = (a > b) && (b > c); <span class="comment">// true && true = true</span></div>
+
+                <div class="interactive-demo">
+                    <h4>🧮 Calculadora de Operadores</h4>
+                    <div class="input-group">
+                        <label for="opA">Valor A:</label>
+                        <input type="number" id="opA" value="10">
+                    </div>
+                    <div class="input-group">
+                        <label for="opB">Valor B:</label>
+                        <input type="number" id="opB" value="5">
+                    </div>
+                    <button class="btn" onclick="calcularOperadores()">Calcular Todos los Operadores</button>
+                    <div class="result-box" id="operadoresResult">
+                        Los resultados aparecerán aquí...
+                    </div>
+                </div>
+
+                <div class="interactive-demo">
+                    <h4>🎮 Simulador de Operadores Lógicos</h4>
+                    <div class="input-group">
+                        <label for="condA">Condición A (true/false):</label>
+                        <select id="condA">
+                            <option value="true">true (verdadero)</option>
+                            <option value="false">false (falso)</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="condB">Condición B (true/false):</label>
+                        <select id="condB">
+                            <option value="true">true (verdadero)</option>
+                            <option value="false">false (falso)</option>
+                        </select>
+                    </div>
+                    <button class="btn" onclick="calcularLogicos()">Calcular Operadores Lógicos</button>
+                    <div class="result-box" id="logicosResult">
+                        Los resultados aparecerán aquí...
+                    </div>
+                </div>
+            </section>
+
+            <!-- Expresiones -->
+            <section id="expresiones" class="section">
+                <h2>➕ Expresiones</h2>
+                <p>Una expresión es una combinación de variables, operadores y valores que produce un resultado.</p>
+
+                <h3>Jerarquía de Operadores en Expresiones</h3>
                 <div class="code-block"><span class="type">int</span> a = <span class="number">10</span>;
 <span class="type">int</span> b = <span class="number">5</span>;
 <span class="type">int</span> c = <span class="number">2</span>;
@@ -898,6 +1317,117 @@
     </div>
 
     <script>
+        // Función para mostrar información de tipos de datos
+        function mostrarInfoTipo() {
+            const tipo = document.getElementById('tipoDato').value;
+            const resultDiv = document.getElementById('tipoResult');
+
+            const info = {
+                'int': {
+                    nombre: 'int (entero)',
+                    descripcion: 'Tipo numérico entero de 32 bits',
+                    rango: '-2,147,483,648 a 2,147,483,647',
+                    ejemplo: 'int edad = 25;',
+                    usos: ['Edad de una persona', 'Cantidad de productos', 'Contadores', 'Días del mes']
+                },
+                'double': {
+                    nombre: 'double (decimal)',
+                    descripcion: 'Tipo numérico decimal de 64 bits',
+                    rango: 'Hasta 15-16 dígitos decimales',
+                    ejemplo: 'double precio = 19.99;',
+                    usos: ['Precios de productos', 'Medidas (altura, peso)', 'Calculaciones científicas', 'Porcentajes']
+                },
+                'boolean': {
+                    nombre: 'boolean (verdadero/falso)',
+                    descripcion: 'Tipo lógico que solo puede ser true o false',
+                    rango: 'Solo dos valores: true o false',
+                    ejemplo: 'boolean activo = true;',
+                    usos: ['Condicionales (if)', 'Bucles (while)', 'Estados (encendido/apagado)', 'Permisos']
+                },
+                'char': {
+                    nombre: 'char (carácter)',
+                    descripcion: 'Tipo para un solo carácter',
+                    rango: 'Un carácter Unicode (16 bits)',
+                    ejemplo: "char letra = 'A';",
+                    usos: ['Letras', 'Dígitos individuales', 'Símbolos', 'Opciones de menú']
+                },
+                'String': {
+                    nombre: 'String (cadena de texto)',
+                    descripcion: 'Tipo para secuencia de caracteres (NO es primitivo)',
+                    rango: 'Cualquier texto',
+                    ejemplo: 'String nombre = "Juan";',
+                    usos: ['Nombres', 'Direcciones', 'Mensajes', 'Documentos']
+                }
+            };
+
+            const datos = info[tipo];
+            resultDiv.innerHTML = `
+                <h3>${datos.nombre}</h3>
+                <p><strong>Descripción:</strong> ${datos.descripcion}</p>
+                <p><strong>Rango:</strong> ${datos.rango}</p>
+                <p><strong>Ejemplo:</strong> <code>${datos.ejemplo}</code></p>
+                <p><strong>Usos comunes:</strong></p>
+                <ul style="margin-top: 10px;">
+                    ${datos.usos.map(u => `<li>✅ ${u}</li>`).join('')}
+                </ul>
+            `;
+        }
+
+        // Función para calcular operadores
+        function calcularOperadores() {
+            const a = parseFloat(document.getElementById('opA').value);
+            const b = parseFloat(document.getElementById('opB').value);
+            const resultDiv = document.getElementById('operadoresResult');
+
+            resultDiv.innerHTML = `
+                <h4>🔢 Operadores Aritméticos</h4>
+                <p><code>${a} + ${b} = ${a + b}</code> (suma)</p>
+                <p><code>${a} - ${b} = ${a - b}</code> (resta)</p>
+                <p><code>${a} * ${b} = ${a * b}</code> (multiplicación)</p>
+                <p><code>${a} / ${b} = ${(a / b).toFixed(2)}</code> (división)</p>
+                <p><code>${a} % ${b} = ${a % b}</code> (módulo/resto)</p>
+
+                <h4 style="margin-top: 20px;">⚖️ Operadores Relacionales</h4>
+                <p><code>${a} == ${b} → ${a == b}</code> (igual)</p>
+                <p><code>${a} != ${b} → ${a != b}</code> (diferente)</p>
+                <p><code>${a} > ${b} → ${a > b}</code> (mayor que)</p>
+                <p><code>${a} < ${b} → ${a < b}</code> (menor que)</p>
+                <p><code>${a} >= ${b} → ${a >= b}</code> (mayor o igual)</p>
+                <p><code>${a} <= ${b} → ${a <= b}</code> (menor o igual)</p>
+            `;
+        }
+
+        // Función para calcular operadores lógicos
+        function calcularLogicos() {
+            const condA = document.getElementById('condA').value === 'true';
+            const condB = document.getElementById('condB').value === 'true';
+            const resultDiv = document.getElementById('logicosResult');
+
+            const and = condA && condB;
+            const or = condA || condB;
+            const notA = !condA;
+            const notB = !condB;
+
+            const boolToText = (val) => val ? '<span style="color: #28a745; font-weight: bold;">true</span>' : '<span style="color: #dc3545; font-weight: bold;">false</span>';
+
+            resultDiv.innerHTML = `
+                <h4>🔗 Operadores Lógicos</h4>
+                <p><strong>Valores:</strong> A = ${boolToText(condA)}, B = ${boolToText(condB)}</p>
+
+                <h4 style="margin-top: 15px;">Resultados:</h4>
+                <p><code>A && B → ${boolToText(and)}</code> <span style="color: #666;">(AND - ambos deben ser true)</span></p>
+                <p><code>A || B → ${boolToText(or)}</code> <span style="color: #666;">(OR - al menos uno debe ser true)</span></p>
+                <p><code>!A → ${boolToText(notA)}</code> <span style="color: #666;">(NOT - invierte A)</span></p>
+                <p><code>!B → ${boolToText(notB)}</code> <span style="color: #666;">(NOT - invierte B)</span></p>
+
+                <div style="margin-top: 20px; padding: 15px; background: #f0f0f0; border-radius: 5px;">
+                    <strong>Explicación:</strong><br>
+                    ${and ? '✅ AND es true porque AMBAS condiciones son true' : '❌ AND es false porque AL MENOS UNA condición es false'}<br>
+                    ${or ? '✅ OR es true porque AL MENOS UNA condición es true' : '❌ OR es false porque AMBAS condiciones son false'}
+                </div>
+            `;
+        }
+
         // Función para crear variables
         function crearVariable() {
             const nombre = document.getElementById('nombreInput').value;
@@ -1111,6 +1641,9 @@
                 });
             });
         });
+
+        // Inicializar el explorador de tipos de datos
+        mostrarInfoTipo();
     </script>
 </body>
 </html>
